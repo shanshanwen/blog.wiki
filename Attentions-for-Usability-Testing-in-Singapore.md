@@ -1,0 +1,26 @@
+[Usability testing](https://www.user.com.sg/5-usability-testing-tools-to-use/) is a method used to evaluate a product or system. This method originates from classical experimental science, allows for complex, large sample testing, and simple qualitative sample testing.
+
+Invite a group of authentic representative users to target products for typical scenarios and encourage them to think aloud while attempting to do their job, and availability staff observes, listens, and records to find out availability issues in the product. It is adapted to all stages of pre-product design and development, mid-term improvement and subsequent maintenance and improvement, and is an important embodiment of user-centred design thinking. There is some attention to usability testing.
+
+The test object is the product, not the user
+For some users, the test has a negative meaning. We need to work hard to make sure they do not think the test is for them. We want to make them understand that they are helping us to test prototypes or websites. In fact, we can not use the term “test”. Instead, we invite participants to help us with the courage to try prototypes. When users find it hard to get things done, we should change the site, not the user. At the same time, we should also consider how well the site fits the typical user’s goals, rather than focusing on how well the user is doing on this task.
+
+More rely on the user’s performance, rather than their preferences
+Through testing, we can measure the user’s performance, as well as their preferences. The user’s performance includes whether the successful completion, the time spent, the error generated and so on. Preferences include user self-reported satisfaction and comfort. Some designers think that if their design caters to the user’s preferences, the user will perform well on the site. But the evidence does not support this. In fact, the user’s performance and their preferences do not correspond to the product.
+
+One study found that about 70% of users agree that performance and preferences are linked. In other words, they perform well on their favourite websites and perform poorly on websites they do not like. However, a relatively large proportion of people (30%) believe that users’ performance and their preference for products do not correspond to each other. They may perform well on sites they do not like, and may not perform well on their favourite sites. There are many explanations as to why people give higher ratings to websites that do not perform well. They may attribute poor performance to themselves, not websites. Or, they may worry that giving a lower rating hurts website designers, which is our feeling. Or, they may not have completed the task, but consider themselves successfully completed, they do not realize the problem. For all these reasons, we recommend that you: rely more on user performance than on their preferences.
+
+Apply your test results
+Usability testing is more than just a milestone in checking the progress of a project; you know, usability testing is not over when the last participant has done the job. The entire team must carefully study the results, set priorities, and modify the site or prototype based on the results.
+
+Based on the user experience, identify the best solution to the problem
+Making any product, including most websites and software, requires thinking about how many different users work, experience, issue, and need. Most projects, including designing or revising websites, deal with time, budget and resource constraints. Balancing all aspects represents a major challenge for most projects.
+
+When you weigh the pros and cons, it’s best to prioritize websites or software that enable the most users to do their job. Studies have shown that the cost of supporting failed customers is significantly higher than the cost of product modifications at development time. You need to carefully consider the consequences of assuming users, usage scenarios, and usability tests in an attempt to find the ideal solution for different customer needs. Can not find the best solution, the user will not be able to complete the task smoothly. Evidence shows that even users who spend more time doing their job in a less-than-perfect product interface are far less likely to be successful in a better product interface.
+
+Learn more about Usability Testing Methods and Services from USER
+USER is a leading [UX](https://www.user.com.sg) consulting company among these providers, it focuses on gaining deeper insight into the human for design innovation and user experience.
+
+Improve your user’s experience and your product by making usability testing a priority. USER, who is a leading UX company based in Singapore, offers Usability Testing Services, with experienced human factor and UX experts, professional testing facilities, we can help you find design issues efficiently and effectively, read more about the USER.
+
+read more: https://uxdesignsg.wordpress.com/2018/01/08/five-thoughts-of-usability-testing-in-singapore/
